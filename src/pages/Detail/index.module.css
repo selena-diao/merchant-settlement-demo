@@ -1,0 +1,124 @@
+.page {
+  min-height: 100vh;
+  background: #f5f7fa;
+  padding: 0 0 48px;
+}
+
+.container {
+  max-width: 840px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.navBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 0 12px;
+}
+
+.navCenter {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.feeCard {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px 24px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+  border: 1px solid #f0f0f0;
+  margin-bottom: 16px;
+}
+
+.statusArea {
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 16px;
+  border: 1px solid #f0f0f0;
+}
+
+.unmatchedActions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.progressSteps {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.bankHint {
+  font-size: 13px;
+  color: #595959;
+  padding-left: 4px;
+}
+
+.failedActions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.settledBanner {
+  background: linear-gradient(135deg, #f6ffed 0%, #d9f7be 100%);
+  border: 1px solid #b7eb8f;
+  border-radius: 12px;
+  padding: 20px 24px;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.settledContent {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.settledIcon {
+  font-size: 24px;
+  color: #52c41a;
+  margin-top: 2px;
+  flex-shrink: 0;
+}
+
+.settledTitle {
+  font-size: 16px;
+  font-weight: 600;
+  color: #135200;
+  margin-bottom: 4px;
+}
+
+.settledDesc {
+  font-size: 13px;
+  color: #237804;
+  line-height: 1.5;
+}
+
+.resetBtn {
+  font-size: 12px;
+  color: #8c8c8c;
+  border-color: #d9d9d9;
+  border-style: dashed;
+  background: transparent;
+}
+
+.resetBtn:hover {
+  color: #fa8c16 !important;
+  border-color: #fa8c16 !important;
+}
+
+.tableLoading {
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  border: 1px solid #f0f0f0;
+}

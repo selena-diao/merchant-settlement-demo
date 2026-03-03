@@ -1,0 +1,141 @@
+.wrapper {
+  padding: 20px 24px;
+  background: #fff;
+  border-radius: 8px;
+}
+
+.compactWrapper {
+  padding: 16px 0;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.label {
+  font-size: 14px;
+  color: #595959;
+  font-weight: 500;
+}
+
+.grossAmount {
+  font-size: 18px;
+  font-weight: 700;
+  color: #141414;
+}
+
+.treeRows {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding-left: 8px;
+}
+
+.treeRow {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 28px;
+}
+
+.treePrefix {
+  font-family: monospace;
+  color: #bfbfbf;
+  font-size: 13px;
+  flex-shrink: 0;
+  width: 20px;
+}
+
+.treeLabel {
+  font-size: 13px;
+  color: #595959;
+  flex: 1;
+  min-width: 80px;
+}
+
+.deductAmount {
+  font-size: 13px;
+  font-weight: 600;
+  color: #cf1322;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.subsidyAmount {
+  font-size: 13px;
+  font-weight: 600;
+  color: #389e0d;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.rateBadge {
+  font-size: 11px;
+  color: #8c8c8c;
+  background: #f5f5f5;
+  padding: 1px 6px;
+  border-radius: 4px;
+  white-space: nowrap;
+  max-width: 120px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.hintBtn {
+  background: none;
+  border: none;
+  padding: 2px 4px;
+  cursor: pointer;
+  color: #bfbfbf;
+  font-size: 13px;
+  line-height: 1;
+  transition: color 0.2s;
+  display: flex;
+  align-items: center;
+}
+
+.hintBtn:hover {
+  color: #1677ff;
+}
+
+.netRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.netLabel {
+  font-size: 14px;
+  font-weight: 600;
+  color: #141414;
+}
+
+.netAmount {
+  font-size: 22px;
+  font-weight: 700;
+  color: #1677ff;
+  font-variant-numeric: tabular-nums;
+}
+
+.modalContent {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 4px 0;
+}
+
+.modalRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+}
+
+.deliveryRuleItem {
+  font-size: 13px;
+  color: #595959;
+  line-height: 2;
+}

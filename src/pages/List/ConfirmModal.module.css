@@ -1,0 +1,30 @@
+.content {
+  padding: 4px 0;
+}
+
+.lineItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 0;
+}
+
+.netRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+}
+
+.netAmount {
+  font-size: 24px;
+  font-weight: 700;
+  color: #1677ff;
+  font-variant-numeric: tabular-nums;
+}
+
+.bankInfo {
+  margin-top: 12px;
+  display: flex;
+  align-items: center;
+}

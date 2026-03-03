@@ -1,0 +1,73 @@
+.content {
+  padding: 4px 0;
+}
+
+.summaryRow {
+  margin-bottom: 6px;
+}
+
+.diffListTitle {
+  font-size: 13px;
+  color: #595959;
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+.diffList {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 8px;
+  background: #fafafa;
+  border-radius: 6px;
+  margin-bottom: 12px;
+}
+
+.diffItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 4px 6px;
+  border-radius: 4px;
+  font-size: 13px;
+}
+
+.diffItemDanger {
+  background: #fff1f0;
+}
+
+.diffOrderId {
+  font-family: monospace;
+  color: #595959;
+  font-size: 12px;
+  flex-shrink: 0;
+}
+
+.diffType {
+  flex: 1;
+  color: #8c8c8c;
+  font-size: 12px;
+}
+
+.diffAmount {
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  font-size: 13px;
+}
+
+.warningBox {
+  display: flex;
+  align-items: flex-start;
+  background: #fff1f0;
+  border: 1px solid #ffccc7;
+  border-radius: 6px;
+  padding: 10px 12px;
+  margin-bottom: 4px;
+}
+
+.netRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4px 0;
+}

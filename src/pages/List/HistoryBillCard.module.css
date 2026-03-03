@@ -1,0 +1,85 @@
+.card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 16px 20px;
+  border: 1px solid #f0f0f0;
+  transition: box-shadow 0.2s ease, transform 0.15s ease;
+  margin-bottom: 12px;
+}
+
+.clickable {
+  cursor: pointer;
+}
+
+.clickable:hover {
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  transform: translateY(-1px);
+  border-color: #d9d9d9;
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.periodTitle {
+  font-size: 15px;
+  font-weight: 600;
+  color: #141414;
+}
+
+.stats {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  margin-bottom: 10px;
+  background: #fafafa;
+  border-radius: 6px;
+  padding: 8px 12px;
+}
+
+.statItem {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1;
+}
+
+.statDivider {
+  width: 1px;
+  height: 28px;
+  background: #f0f0f0;
+  margin: 0 12px;
+}
+
+.netRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 12px;
+  padding: 0 2px;
+}
+
+.cardFooter {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  border-top: 1px solid #f5f5f5;
+  padding-top: 12px;
+  margin-top: 4px;
+}
+
+.actionGroup {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.settledText {
+  font-size: 12px;
+  color: #52c41a;
+  display: flex;
+  align-items: center;
+}
